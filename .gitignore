@@ -1,0 +1,35 @@
+# macOS
+.DS_Store
+
+# Xcode: per-user settings and build output
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+DerivedData/
+build/
+*.xcresult
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM
+*.dSYM.zip
+*.xcarchive
+
+# Swift Package Manager
+.swiftpm/
+.build/
+
+# Signing: never share certificates, profiles or your own team ID
+Config/Signing.local.xcconfig
+*.local.xcconfig
+*.mobileprovision
+*.provisionprofile
+*.p12
+*.cer
+*.certSigningRequest
+*.pem
+*.key
+
+# Personal test media
+reference.MOV

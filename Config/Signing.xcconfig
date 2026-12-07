@@ -1,0 +1,14 @@
+//
+//  Signing.xcconfig
+//  BrighText
+//
+//  Created by Nino.
+//  © 2026 Nino. All rights reserved.
+//
+//  No signing team is stored in the project. To build, either choose your own Team in Xcode
+//  (target BrighText → Signing & Capabilities), or create Config/Signing.local.xcconfig with
+//  the line `DEVELOPMENT_TEAM = YOURTEAMID`. That file is ignored by git and never shared.
+
+DEVELOPMENT_TEAM =
+
+#include? "Signing.local.xcconfig"
